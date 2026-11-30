@@ -1,0 +1,4 @@
+[
+  {"id": "A1", "slot_id": "S1", "student": "Иванов И.И.", "purpose": "справка", "status": "active"},
+  {"id": "A2", "slot_id": "S2", "student": "Петров П.П.", "purpose": "заявление", "status": "cancelled"}
+]

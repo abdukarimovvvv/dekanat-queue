@@ -1,0 +1,4 @@
+[
+  {"id": "S1", "date": "2026-12-01", "start": "10:00", "duration_min": 15},
+  {"id": "S2", "date": "2026-12-01", "start": "10:15", "duration_min": 15}
+]
