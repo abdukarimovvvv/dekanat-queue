@@ -27,6 +27,8 @@ def check_slot(slot_id, now, slots, appointments):
 
 
 def book_slot(slot_id, student, purpose, now, slots, appointments):
+    # требуется блокировка на уровне хранилища данных
+    # US-02: уточнение комментария к book_slot
     # Проверка и создание записи выполняются под одной блокировкой
     # (учебный однопроцессный прототип, review R-1).
     ok, error = check_slot(slot_id, now, slots, appointments)
